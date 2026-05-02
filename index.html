@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Happy Birthday Papa ❤️</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600&display=swap"        
+    rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<canvas id="confetti"></canvas>
+
+<div id="startScreen" onclick="startExperience()">   
+    <h1>Tap anywhere Papa ❤️</h1>
+</div>
+
+<audio id="bgMusic" loop volume="0.3">    
+<source src="music/song.mp3" type="audio/mp3">
+</audio>
+
+
+<div class="balloons">
+    <span>🎈</span>
+    <span>🎈</span>
+    <span>🎈</span>
+    <span>🎈</span>
+    <span>🎈</span>
+</div>
+
+<div class="container">
+
+    <!-- Slide 1 -->
+   <div class="slide active">
+        <h1>🎉 Happy Birthday Papa 🎉</h1>
+    <p id="typing1"></p>
+   </div>
+
+    <!-- Slide 2 -->
+    <div class="slide">
+        <h1>Best Father Ever 👑</h1>
+        <p>You are my hero 💪</p>
+        <p id="typing2"></p>
+       <img src="images/papa1.jpg" alt="Papa">
+    </div>
+
+    <!-- Slide 3 -->
+<div class="slide">
+    <h1>❤️ Thank You Papa ❤️</h1>
+    <p id="typing3"></p>
+    <img src="images/papa2.jpg" alt="Papa">
+    <p style="margin-top:20px; font-size:16px;">
+        — Your abhinav
+    </p>
+</div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
